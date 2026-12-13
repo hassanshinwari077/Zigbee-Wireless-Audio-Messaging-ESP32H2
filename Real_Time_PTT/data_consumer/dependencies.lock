@@ -1,0 +1,35 @@
+dependencies:
+  espressif/esp-zigbee-lib:
+    component_hash: a77267ebb510b80f568d96ec8d00082dd7a0937c3dd5b094555071d7ce8f51c5
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 2.1.0
+  example_common:
+    dependencies: []
+    source:
+      path: C:\ESP32_Projects\esp-zigbee-sdk\examples\utils\example_common
+      type: local
+    version: '*'
+  idf:
+    source:
+      type: idf
+    version: 5.5.4
+  switch_driver:
+    dependencies: []
+    source:
+      path: C:\ESP32_Projects\esp-zigbee-sdk\examples\utils\switch_driver
+      type: local
+    version: '*'
+direct_dependencies:
+- espressif/esp-zigbee-lib
+- example_common
+- idf
+- switch_driver
+manifest_hash: 1a560b7edcae16c87218e8550554d6025876cf6d96c5d5f5af2fe7bcf839cab2
+target: esp32h2
+version: 2.0.0
